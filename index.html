@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Ledger Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Payment Ledger</h1>
+        <p>Payment Management Dashboard</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to your Dashboard</h2>
+            <p>Monitor accounts, payments and transactions.</p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Transactions</h3>
+                <p id="total-transactions">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Successful Payments</h3>
+                <p id="successful-transactions">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Payment Amount</h3>
+                <p id="total-payment">₹0</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Account Summary</h2>
+            <div id="account-summary">
+                Loading account details...
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Transaction History</h2>
+            <div id="transaction-history">
+                Loading transactions...
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
